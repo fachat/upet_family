@@ -25,3 +25,7 @@ clone:
 update:
 	git pull
 	for i in $(SUBS); do make -C $$i update; done
+
+status:
+	for i in $(SUBS); do make -C $$i status; done
+
