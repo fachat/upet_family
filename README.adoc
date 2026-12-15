@@ -122,6 +122,11 @@ The PETIO board completes the Ultra-CPU to a PET clone:
 
 * http://www.6502.org/users/andre/csa/petio/index.html[PETIO CS/A board for the Ultra-CPU]
 
+The FPGA-based CBMIO board completes the Ultra-CPU not just to a PET clone, but mostly to an Ulti-PET (without audio),
+with the additional options to use B-Series Connectors for keyboard and userport.
+
+* https://github.com/fachat/csa_cbmio[CBM I/O Board]
+
 Other CS/A bus boards are here http://www.6502.org/users/andre/csa/index.html[]
 
 === Additional stuff
