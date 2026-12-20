@@ -1,6 +1,6 @@
 BASE=$(shell git remote -v | cut -f 2- | sed -e "s%fachat/.*%fachat%g" | uniq )
 
-SUBS=roms fpga ultracpu micropet ultipet ultrabus wifi-option software keyboard emu manual cbmio
+SUBS=roms fpga ultracpu micropet ultipet ultrabus wifi-option software keyboard emu manual cbmio petio
 
 all:
 	@echo "Run 'make clone' to download all related repositories as subdirectories to this one"
@@ -20,6 +20,7 @@ clone:
 	test -d manual || git clone $(BASE)/upet_manual manual
 	test -d emu || git clone $(BASE)/xcbm emu
 	test -d cbmio || git clone $(BASE)/csa_cbmio cbmio
+	test -d petio || git clone $(BASE)/csa_petio petio
 	for i in $(SUBS); do make -C $$i clone; done
 
 update:
