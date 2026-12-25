@@ -38,7 +38,7 @@ All variants center around a set of core features, as implemented in the Ultra-C
 * Up to 13.5 MHz 65816 CPU, with 1MB RAM (512k fast, 512k media RAM)
 * 720x576 VGA with 16 colours out of 64, various modes incl. Colour-PET and C64-alike, incl. sprites - see the README in the fpga sub-repository.
 * USB host for keyboard and mouse
-* DAC (DMA) audio output
+* DAC (DMA) audio output (FPGA-based boards; the earlier CPLD-based Micro-PET 1.x/2.x and Ultra-CPU 1.x have no DAC)
 * Port for SD-Card adapter
 * Port for Network, with either Ethernet or Wifi options
 * RTC chip

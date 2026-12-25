@@ -56,7 +56,26 @@ SPI control::
 	POKE 59400, 8	:REM slow SPI
 
 
+USB
+---
+
+USB driver log::
+
+(rolling log with 25 lines of 40 characters at $08b800 in the video bank; in 80 column mode each
+screen row shows two log lines. It starts again at the top when the end is reached)
+
+	POKE 59520, 12: POKE 59521, 56	:REM SHOW LOG
+	POKE 59520, 12: POKE 59521, 16	:REM BACK TO NORMAL SCREEN
+
+Watch the log while plugging in devices, any key returns to the normal screen::
+
+	10 POKE 59520, 12: POKE 59521, 56
+	20 GET A$: IF A$="" GOTO 20
+	30 POKE 59520, 12: POKE 59521, 16
+
 DAC Audio::
+
+(FPGA-based boards only; the CPLD-based Micro-PET 1.x/2.x and Ultra-CPU 1.x have no DAC)
 
 - $e83f (59455): Control (r/w)
   - b4: enable IRQ when DMA is done (but SPI not yet finished)
